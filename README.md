@@ -1,26 +1,25 @@
 # Alexandr Motologa
 
-### Senior AI Engineer & Automation Specialist | GenAI Workflows, LLM Pipelines & Product Architecture
+### AI Engineer & Automation Architect | LLM Guardrails, Evals & n8n Systems
 
-I architect production AI pipelines, SaaS products, and mobile growth automation. Certified Bubble.io Developer with 5+ years at EazyCode and Founder of MTLG Labs, creator of ASOCraft, AppSentinel, UACraft, SnapFrame.store, and MCP Studio.
+I build deterministic LLM guardrails, model evaluation pipelines, enterprise n8n automation workflows, and production SaaS products (15+ shipped MVPs across 5+ years at EazyCode). Founder of MTLG Labs.
 
 [mtlg.site](https://mtlg.site) • [mtlglabs.space](https://mtlglabs.space) • [LinkedIn](https://www.linkedin.com/in/alexandr-motologa/)
 
 ---
 
-## Featured AI & Automation Systems
+## Featured AI Systems & Live Interactive Demos
 
-| Project | Focus Area | Description |
-|:---|:---|:---|
-| **[asocraft](https://github.com/alexandrmotologa/asocraft)** | ASO & Localization | Automated App Store & Google Play multi-language localization pipeline with character boundary enforcement and Fastlane export. |
-| **[appsentinel](https://github.com/alexandrmotologa/appsentinel)** | Review Triage & Alerts | Real-time mobile app review triage, hardware extraction, and crash spike monitoring for App Store and Google Play feeds. |
-| **[uacraft](https://github.com/alexandrmotologa/uacraft)** | UA & Marketing Automation | Autonomous ad creative, video hook, and copy mutation engine with 9:16 safe-zone validation and bulk ad platform export. |
-| **[mcp-studio](https://mcp.mtlglabs.space)** | AI DevTools | Desktop IDE and testing workbench for the Model Context Protocol with schema validation and config exports for Claude and Cursor. |
-| **[snapframe.store](https://snapframe.store)** | Store Assets Automation | In-browser screenshot studio with 3D device framing, panoramic layouts, and Fastlane exports for the App Store and Google Play. |
-| **[oneira](https://www.oneira.space)** | AI Product | AI-native emotional wellbeing platform built with Next.js, React 19, Google Gemini, Firebase, and native Android Kotlin. |
-| **[n8n-enterprise-ai-pack](https://github.com/alexandrmotologa/n8n-enterprise-ai-pack)** | Workflow Automation | Self-hosted n8n workflow blueprints in Docker with Zod/JSON Schema LLM routing, pgvector RAG, and Slack human-in-the-loop approvals. |
-| **[screenforge](https://github.com/alexandrmotologa/screenforge)** | Desktop Video Studio | Cross-platform screen recording studio with smart auto-zoom, spring physics cursor smoothing, and 4K export. |
-| **[stealth-voice-copilot](https://github.com/alexandrmotologa/stealth-voice-copilot)** | On-Device Voice AI | Offline voice assistant running Silero VAD, local Whisper, and quantized LLMs over a true black lockscreen overlay. |
+| Project | Live Demo | Stack & Focus | Description |
+|:---|:---|:---|:---|
+| **[n8n-nodes-guardrails](https://github.com/alexandrmotologa/n8n-nodes-guardrails)** | [Vercel Playground](https://n8n-nodes-guardrails-playground.vercel.app) | TypeScript, n8n, AES-256-GCM | Zero-leak bidirectional PII masking vault, multilingual prompt injection defense, spend circuit breaker, and GDPR audit engine for n8n AI workflows. |
+| **[n8n-enterprise-ai-pack](https://github.com/alexandrmotologa/n8n-enterprise-ai-pack)** | [Vercel Cockpit](https://n8n-enterprise-ai-pack.vercel.app) | n8n, pgvector, Qdrant, Slack HITL | Enterprise n8n automation workflows with 3-way invoice matching, continuous pgvector/Qdrant RAG memory, and Slack human-in-the-loop approvals (HMAC-SHA256). |
+| **[evalarena](https://github.com/alexandrmotologa/evalarena)** | [Vercel Demo](https://evalarena-green.vercel.app) | React 19, SQLite, Go | Self-hosted pairwise blind model evaluation arena comparing LLM quality, latency, and cost-efficiency on a live Pareto frontier. |
+| **[promptevolve](https://github.com/alexandrmotologa/promptevolve)** | [Vercel Sandbox](https://promptevolve.vercel.app) | WebAssembly, Go, LLM Evals | Automated prompt evolution compiler and few-shot optimizer with statistical gating, clause ablation, and cost-per-million call projections. |
+| **[swarmpulse](https://github.com/alexandrmotologa/swarmpulse)** | [Vercel Simulator](https://swarmpulse-gules.vercel.app) | WebAssembly, OTLP, Go | Real-time multi-agent observability proxy, loop and deadlock detector, time-travel trace scrubber, and circuit breaker for LLM swarms. |
+| **[mcp-studio](https://github.com/alexandrmotologa/mcp-studio)** | [Web Portal](https://mcp.mtlglabs.space) | Electron, React 19, MCP | Desktop IDE and testing workbench for the Model Context Protocol with JSON Schema inspection and config exports for Claude and Cursor. |
+| **[oneira](https://www.oneira.space)** | [Live App](https://www.oneira.space) | Next.js, Gemini, Android Kotlin | AI emotional wellbeing product shipped across web (Next.js, Firebase) and native Android on Google Play. |
+| **[asocraft](https://github.com/alexandrmotologa/asocraft)** | [CLI & Specs](https://github.com/alexandrmotologa/asocraft) | TypeScript, Zod, Fastlane | Automated multi-language App Store & Google Play ASO localization pipeline with strict character limits and Fastlane export. |
 
 ---
 
@@ -32,14 +31,13 @@ I architect production AI pipelines, SaaS products, and mobile growth automation
 
 ## Core tech stack
 
-- **AI & Automation:** Model Context Protocol (MCP), LLM APIs (Anthropic Claude, OpenAI, Gemini), Structured Outputs (Zod, JSON Schema), Agentic Workflows, n8n, Fastlane
-- **No-Code & Product Delivery:** Bubble.io (Certified Developer, 5+ yrs), Custom JS/Node.js Plugins, Stripe Connect, RBAC
-- **Full-Stack & Languages:** TypeScript, JavaScript, Python 3.12, Node.js, React 19, Next.js, TailwindCSS
-- **Platforms & Desktop:** Tauri v2, Electron, Android (Kotlin, Jetpack Compose), Chromium DevTools Extensions
-- **Databases & Storage:** PostgreSQL, Supabase, Firebase, pgvector, SQLite, IndexedDB
-- **DevOps & Cloud:** Docker, GitHub Actions CI/CD, Linux, Vercel
+- **AI Security, Guardrails & Evals:** Reversible PII Vaulting (AES-256-GCM), Prompt Injection Defense, Spend Circuit Breakers, LLM Preference & Regression Evals, OpenTelemetry (OTLP)
+- **Workflow Automation & Orchestration:** n8n (Docker & Custom Nodes), Model Context Protocol (MCP), Claude / OpenAI / Gemini APIs, Zod & JSON Schema Validation, Slack HITL, Fastlane
+- **Full-Stack & Languages:** TypeScript, JavaScript, Node.js, Python 3.12, React 19, Next.js, TailwindCSS, Go, WebAssembly (WASM)
+- **Databases & Vector Storage:** PostgreSQL, pgvector, Qdrant, Supabase, Firebase, SQLite
+- **SaaS & Product Delivery:** 15+ Production SaaS MVPs, Stripe Connect, RBAC, Bubble.io & Custom JS/Node.js Plugins, Electron, Android (Kotlin, Jetpack Compose), Docker, Vercel, GitHub Actions CI/CD
 
-**Verified Credentials:** Certified Bubble Developer, Anthropic (MCP & Claude), OpenAI (Agents & Workflows), and 3 Microsoft Azure AI credentials.
+**Verified Credentials:** Anthropic (MCP: Advanced Topics, Claude on Google Cloud), OpenAI (Agents and Workflows), Microsoft (GitHub Foundations & Copilot Fundamentals, Azure AI credentials), and Certified Bubble Developer.
 
 ---
 
