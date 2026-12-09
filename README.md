@@ -1,8 +1,8 @@
 # Alexandr Motologa
 
-### AI Engineer & Automation Architect | LLM Guardrails, Evals & n8n Systems
+### Senior AI Engineer & Automation Architect | LLM Guardrails, Evals, n8n & Mobile AI
 
-I build deterministic LLM guardrails, model evaluation pipelines, enterprise n8n automation workflows, and production SaaS products (15+ shipped MVPs across 5+ years at EazyCode). Founder of MTLG Labs.
+Senior AI Engineer building deterministic LLM guardrails, model evaluation pipelines, enterprise n8n workflows, mobile growth automation, and production SaaS products (15+ shipped MVPs across 5+ years at EazyCode). Founder of MTLG Labs.
 
 [mtlg.site](https://mtlg.site) • [mtlglabs.space](https://mtlglabs.space) • [LinkedIn](https://www.linkedin.com/in/alexandr-motologa/)
 
