@@ -37,7 +37,7 @@ Senior AI Engineer building deterministic LLM guardrails, model evaluation pipel
 - **Databases & Vector Storage:** PostgreSQL, pgvector, Qdrant, Supabase, Firebase, SQLite
 - **SaaS & Product Delivery:** 15+ Production SaaS MVPs, Stripe Connect, RBAC, Bubble.io & Custom JS/Node.js Plugins, Electron, Android (Kotlin, Jetpack Compose), Docker, Vercel, GitHub Actions CI/CD
 
-**Verified Credentials:** Anthropic (MCP: Advanced Topics, Claude on Google Cloud), OpenAI (Agents and Workflows), Microsoft (GitHub Foundations & Copilot Fundamentals, Azure AI credentials), and Certified Bubble Developer.
+**Verified Credentials:** Anthropic (`Claude Code in Action`, `Building with the Claude API`, `MCP: Advanced Topics`, `Claude on Google Cloud`), LangChain Academy (`Introduction to LangChain - Python`), OpenAI (`Agents and Workflows`), Microsoft (`GitHub Foundations & Copilot Fundamentals`, Azure AI credentials), and Certified Bubble Developer.
 
 ---
 
